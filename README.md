@@ -1,4 +1,5 @@
 🏥 Hospital Stay Prediction — Data Mining Project
+
 📌 Project Overview
 
 This project focuses on analyzing hospital patient data to predict the length of stay (Stay_Days) using Data Mining and Machine Learning techniques.
@@ -28,17 +29,21 @@ The following preprocessing steps were performed:
 ✔ Missing Values Check
 Identified missing values
 Applied appropriate handling techniques
+
 ✔ Duplicate Detection
 Checked full row duplicates
 Checked duplicate IDs
+
 ✔ Data Validity Rules
 Negative values detection
 Out-of-range values
 Data consistency validation
+
 ✔ Category Cleaning
 Removed extra spaces
 Standardized casing
 Fixed inconsistent labels
+
 📈 Exploratory Data Analysis (EDA)
 
 EDA included:
