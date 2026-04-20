@@ -1,79 +1,160 @@
-🏥 Hospital Stay Prediction — Data Mining Project
+# 🏥 Hospital Stay Prediction — Healthcare Data Mining Project
 
-📌 Project Overview
+## 📌 Project Overview
 
-This project focuses on analyzing hospital patient data to predict the length of stay (Stay_Days) using Data Mining and Machine Learning techniques.
+This project analyzes hospital admission data and predicts **patient length of stay (Stay_Days)** using Data Mining and Machine Learning techniques.
 
-Predicting hospital stay duration helps healthcare systems:
+The goal is to:
 
-Improve hospital resource planning
-Reduce overcrowding
-Optimize bed allocation
-Improve patient care efficiency
+* Understand hospital admission patterns  
+* Identify factors affecting patient stay duration  
+* Improve hospital resource planning  
+* Reduce overcrowding  
+* Support data-driven healthcare decisions  
 
-This project explores data cleaning, exploratory analysis, and predictive modeling to solve this real-world healthcare problem.
+---
 
-🎯 Project Objectives
-Understand hospital dataset structure
-Perform data cleaning and preprocessing
-Detect duplicates and inconsistencies
-Validate data quality
-Perform exploratory data analysis (EDA)
-Build predictive machine learning models
-Evaluate model performance 
+## 📊 Dataset Features
 
-🔍 Data Preprocessing Steps
+* case_id  
+* Hospital  
+* Hospital_type  
+* Hospital_city  
+* Hospital_region  
+* Available_Extra_Rooms_in_Hospital  
+* Department  
+* Ward_Type  
+* Ward_Facility  
+* Bed_Grade  
+* patientid  
+* City_Code_Patient  
+* Type of Admission  
+* Illness_Severity  
+* Patient_Visitors  
+* Age  
+* Admission_Deposit  
+* Stay_Days (Target Variable)
 
-The following preprocessing steps were performed:
+---
 
-✔ Missing Values Check
-Identified missing values
-Applied appropriate handling techniques
+## 🔍 Project Workflow
 
-✔ Duplicate Detection
-Checked full row duplicates
-Checked duplicate IDs
+1. Data Understanding  
+2. Data Cleaning  
+3. Missing Values Handling  
+4. Duplicate Detection  
+5. Validity Checks  
+6. Exploratory Data Analysis (EDA)  
+7. Feature Engineering  
+8. Model Training  
+9. Model Evaluation  
+10. Model Comparison  
 
-✔ Data Validity Rules
-Negative values detection
-Out-of-range values
-Data consistency validation
+---
 
-✔ Category Cleaning
-Removed extra spaces
-Standardized casing
-Fixed inconsistent labels
+## 🤖 Machine Learning Models Used
 
-📈 Exploratory Data Analysis (EDA)
+* Logistic Regression  
+* Decision Tree  
+* Random Forest  
+* Support Vector Machine (SVM)
 
-EDA included:
+---
 
-Distribution of Stay_Days
-Age group analysis
-Illness severity distribution
-Admission type analysis
-Visitors vs Stay duration
-Deposit amount distribution
+## 📈 Key Insights
 
-Visualizations used:
+* Severe illness cases resulted in longer hospital stays  
+* Emergency admissions had higher stay duration  
+* Higher admission deposits correlated with longer stays  
+* Some departments showed higher average stay duration  
+* Random Forest achieved best prediction performance  
 
-Count plots
-Histograms
-Box plots
-Correlation heatmaps
-🤖 Machine Learning Models
+---
 
-The following models were tested:
+## 📊 Model Performance
 
-Decision Tree
-Random Forest
-Logistic Regression
-📊 Model Evaluation Metrics
+| Model | Performance |
+|-------|-------------|
+| Logistic Regression | Baseline |
+| Decision Tree | Good |
+| Random Forest | Best |
+| SVM | Moderate |
 
-Models were evaluated using:
+---
 
-Accuracy
-Precision
-Recall
-F1 Score
-Confusion Matrix
+## 🔍 Data Quality Checks
+
+### ✔ Missing Values
+* Identified missing values
+* Applied appropriate handling methods
+
+### ✔ Duplicate Check
+* Checked duplicate rows
+* Checked duplicate case IDs
+
+### ✔ Validity Rules
+* Negative values detection
+* Outlier detection
+* Data consistency validation
+
+### ✔ Category Cleaning
+* Removed extra spaces
+* Standardized case formatting
+* Fixed inconsistent labels
+
+---
+
+## 🛠 Tools & Technologies
+
+* Python  
+* Pandas  
+* NumPy  
+* Matplotlib  
+* Seaborn  
+* Scikit-learn  
+* Jupyter Notebook  
+* Orange Data Mining (Optional)
+
+---
+
+## 📁 Project Structure
+
+```
+Hospital-Stay-Prediction
+│
+├── Data
+│   └── hospital_train.csv
+│
+├── Notebooks
+│   └── Hospital_Data_Mining.ipynb
+│
+├── Reports
+│
+├── Visualizations
+│
+└── README.md
+```
+
+---
+
+## 🚀 Future Work
+
+* Hyperparameter tuning  
+* Deep Learning models  
+* Model deployment  
+* Real-time hospital prediction system  
+
+---
+
+## 👩‍💻 Author
+
+**Neama Darwesh**  
+Veterinary Doctor | Data Analyst | Machine Learning Enthusiast  
+
+Interested in applying AI and Data Science to healthcare and veterinary challenges.
+
+---
+
+## ⭐ Project Goal
+
+This project demonstrates how **Data Mining and Machine Learning** can help healthcare systems improve patient management and hospital efficiency.
